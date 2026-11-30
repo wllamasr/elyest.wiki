@@ -1,0 +1,1 @@
+The documentation is being published from the repository's wiki/ folder.
